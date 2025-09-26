@@ -1,0 +1,3 @@
+OPENAI_API_KEY=sk-dev-RGm2QxeyNtVpid5dChIcCX126HLAI6H4PfAASBeB112NwBko
+OPENAI_API_BASE=https://bi.ganjiuwanshi.com/v1
+OPENAI_MODEL_NAME=gpt-4o-mini
